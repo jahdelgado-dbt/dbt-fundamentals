@@ -1,0 +1,6 @@
+models:
+  - name: zd142509_public_orders
+    description: "ZD 142509 repro: public model consumed by zd142509_consumer via cross-project ref"
+    config:
+      access: public
+      materialized: view
